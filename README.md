@@ -1,2 +1,2 @@
-# Object_Detection_OpenCV
-Object Detection with OpenCV
+# OpenCV
+Object Detection and Image Process with OpenCV
