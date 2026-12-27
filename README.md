@@ -1,2 +1,2 @@
-# Object_Detection_OpenCV_L1.ipynb
-Object Detection with OpenCV L1
+# Object_Detection_OpenCV
+Object Detection with OpenCV
